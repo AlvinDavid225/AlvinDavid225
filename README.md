@@ -29,7 +29,7 @@ Designed and implemented a real-time fleet operations platform that processes **
 ## 🏗️ Azure Databricks E-Commerce Lakehouse
 **Azure Databricks · Delta Lake · Unity Catalog · Databricks Workflows · AI/BI Dashboard**
 
-🔗 https://github.com/AlvinDavid225/azure-databricks-ecommerce-pipeline
+🔗 https://github.com/AlvinDavid225/azure-databricks-ecommerce-lakehouse
 
 Built an enterprise-style Lakehouse using the Medallion Architecture to process **1.5M+ Brazilian e-commerce records**.
 
