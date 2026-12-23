@@ -1,137 +1,32 @@
-# Hi, I'm Alvin David 👋
+# Hi, I'm Alvin David
 
-I'm a **Data Engineer** with **3 years of production ETL experience** at Cognizant and hands-on expertise building modern **Azure Data Engineering** solutions using **Azure Databricks, PySpark, Delta Lake, Structured Streaming, Unity Catalog, Azure Data Factory, and Azure Event Hubs**.
+**Data Engineer | Azure Databricks, PySpark, Delta Lake, Azure Data Factory**
 
-My work focuses on designing scalable **batch and real-time data pipelines**, implementing **Medallion Architecture**, optimizing Spark workloads, and building reliable, analytics-ready lakehouse solutions.
+I spent 3 years at Cognizant building production ETL pipelines with Talend, AWS S3, Redshift and SQL. I now build end-to-end Azure lakehouse projects, from ingestion to dashboard.
 
----
+[LinkedIn](https://linkedin.com/in/alvindavid225) · [Email](mailto:alvindavid225@gmail.com) · [Certifications](https://github.com/AlvinDavid225/professional-certifications)
 
-# 🚀 Featured Projects
+## Featured projects
 
-## ⚡ Fleet Telemetry Real-Time Streaming Platform
-**Azure Event Hubs · Azure Databricks · Structured Streaming · Delta Lake · Unity Catalog · Databricks AI/BI**
+| Project | Problem solved | Scale | Stack |
+|---|---|---|---|
+| **[MediNexus Healthcare Platform](https://github.com/AlvinDavid225/medinexus-azure-data-platform)** | One metadata-driven framework loads database tables and partner files, with audit logs and email status | 5 sources, 8 metadata mappings, 3 Gold tables | ADF, Databricks, Azure SQL, Unity Catalog |
+| **[Fleet Telemetry Streaming](https://github.com/AlvinDavid225/azure-databricks-real-time-streaming)** | Turns live vehicle events into one current alert record per vehicle | 163K+ simulated events, 3 concurrent streams | Event Hubs, Structured Streaming, Delta Lake |
+| **[E-Commerce Lakehouse](https://github.com/AlvinDavid225/azure-databricks-ecommerce-lakehouse)** | Turns 9 raw CSV files into a governed star schema, refreshed by a scheduled job | 1.5M+ records, 5 Gold tables | Databricks Workflows, Unity Catalog, AI/BI |
+| **[NYC Taxi Pipeline](https://github.com/AlvinDavid225/nyc-taxi-azure-databricks-pipeline)** | Fixed a schema mismatch that sent 92% of rows to rescued data, and handled 88% Manhattan skew | 38.3M trips | PySpark, Delta Lake, Key Vault, Power BI |
 
-🔗 https://github.com/AlvinDavid225/azure-databricks-real-time-streaming
+These are independent portfolio projects using public, simulated or demonstration data. MediNexus was implemented in my own Azure subscription, based on a published reference architecture.
 
-Designed and implemented a real-time fleet operations platform that processes **163,000+ streaming telemetry events** with **sub-60-second alert latency**.
+**Also:** [ADF Real-World Scenarios](https://github.com/AlvinDavid225/ADF-Real-World-Scenarios), a guide to 11 pipeline patterns including watermarking, event triggers and error logging.
 
-**Highlights**
+## Skills
 
-- Azure Event Hubs (Kafka endpoint) ingestion
-- Bronze → Silver → Gold streaming architecture
-- Structured Streaming with watermarking and checkpointing
-- Tumbling-window aggregations and stream-static joins
-- `foreachBatch` + Delta MERGE for idempotent alert management
-- Live operational dashboard using Databricks AI/BI
+- **Production experience:** SQL, Talend, AWS S3, Amazon Redshift, ETL
+- **Azure projects:** Databricks, Data Factory, ADLS Gen2, Event Hubs, Key Vault, Unity Catalog
+- **Processing:** Python, PySpark, Structured Streaming, Delta Lake
+- **Modeling and reporting:** Medallion architecture, star schema, Power BI, Databricks AI/BI
 
----
+## Certifications
 
-## 🏗️ Azure Databricks E-Commerce Lakehouse
-**Azure Databricks · Delta Lake · Unity Catalog · Databricks Workflows · AI/BI Dashboard**
-
-🔗 https://github.com/AlvinDavid225/azure-databricks-ecommerce-lakehouse
-
-Built an enterprise-style Lakehouse using the Medallion Architecture to process **1.5M+ Brazilian e-commerce records**.
-
-**Highlights**
-
-- Bronze / Silver / Gold architecture
-- Delta MERGE for incremental loading
-- Unity Catalog governance and lineage
-- Star schema dimensional modeling
-- OPTIMIZE + ZORDER performance tuning
-- Automated orchestration using Databricks Workflows
-
----
-
-## 🚕 NYC Yellow Taxi Data Pipeline
-**Azure Databricks · PySpark · Delta Lake · Azure Key Vault · Power BI**
-
-🔗 https://github.com/AlvinDavid225/nyc-taxi-azure-databricks-pipeline
-
-Designed a large-scale batch pipeline processing **38.3 million NYC Yellow Taxi trips**.
-
-**Highlights**
-
-- Solved schema mismatch across monthly datasets
-- Broadcast joins for shuffle reduction
-- Data skew mitigation using salting
-- Delta Lake optimization using ZORDER
-- Azure Key Vault + OAuth authentication
-- Interactive Power BI reporting
-
----
-
-## 🔄 Azure Data Factory Real-World Scenarios
-
-🔗 https://github.com/AlvinDavid225/ADF-Real-World-Scenarios
-
-A collection of reusable Azure Data Factory patterns commonly used in enterprise data engineering projects.
-
-**Includes**
-
-- Metadata-driven pipelines
-- Watermark-based incremental loading
-- Event-driven ingestion
-- Dynamic parameterization
-- Error logging and monitoring
-- Production-oriented orchestration patterns
-
----
-
-# 🛠 Technical Skills
-
-### Programming
-
-- SQL
-- Python
-
-### Big Data
-
-- Apache Spark
-- PySpark
-- Structured Streaming
-- Delta Lake
-
-### Azure
-
-- Azure Databricks
-- Azure Data Factory
-- ADLS Gen2
-- Azure Event Hubs
-- Unity Catalog
-- Azure Key Vault
-
-### Data Engineering
-
-- ETL / ELT
-- Medallion Architecture
-- Data Modeling
-- Star Schema
-- Broadcast Joins
-- Data Skew Mitigation
-- Incremental Data Loading
-- Spark Performance Optimization
-
-### Other
-
-- AWS S3
-- Amazon Redshift
-- Power BI
-- Git
-
----
-
-# 📜 Certifications
-
-- Microsoft Certified: Azure Fundamentals (AZ-900)
-- Microsoft Certified: Azure Data Fundamentals (DP-900)
-- Microsoft Certified: Azure AI Fundamentals (AI-900)
-- AWS Certified Cloud Practitioner
-
----
-
-# 📫 Connect
-
-- GitHub: https://github.com/AlvinDavid225
-- LinkedIn: https://linkedin.com/in/alvindavid225
+- Microsoft Certified: Azure Fundamentals (AZ-900), Azure Data Fundamentals (DP-900), Azure AI Fundamentals (AI-900)
+- AWS Certified Cloud Practitioner (May 2023 to May 2026)
