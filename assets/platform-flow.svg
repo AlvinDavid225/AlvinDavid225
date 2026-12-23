@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-labelledby="title desc">
+  <title id="title">Data engineering platform flow</title>
+  <desc id="desc">Source data moves through orchestration and a lakehouse to analytics.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101b32"/><stop offset="1" stop-color="#173c55"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#42d6c5"/><stop offset="1" stop-color="#65a9ff"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#86c9e8" stroke-opacity=".08"/></pattern>
+  </defs>
+  <rect width="1000" height="230" rx="16" fill="url(#bg)"/>
+  <rect width="1000" height="230" rx="16" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="38" y="42" fill="#77e5d8" font-size="14" font-weight="700" letter-spacing="2.5">DATA ENGINEERING PORTFOLIO</text>
+    <text x="38" y="76" fill="#f1f6ff" font-size="28" font-weight="700">From source to insight</text>
+    <path d="M90 155H912" stroke="url(#accent)" stroke-width="3" fill="none"/>
+    <g fill="#18334b" stroke="#5396b4" stroke-width="1.5">
+      <rect x="38" y="109" width="194" height="91" rx="12"/>
+      <rect x="282" y="109" width="194" height="91" rx="12"/>
+      <rect x="526" y="109" width="194" height="91" rx="12"/>
+      <rect x="770" y="109" width="194" height="91" rx="12"/>
+    </g>
+    <g fill="#66dbce" font-size="12" font-weight="700" letter-spacing="1.2">
+      <text x="56" y="133">01  INGEST</text><text x="300" y="133">02  ORCHESTRATE</text>
+      <text x="544" y="133">03  LAKEHOUSE</text><text x="788" y="133">04  ANALYZE</text>
+    </g>
+    <g fill="#f1f6ff" font-size="17" font-weight="700">
+      <text x="56" y="158">Sources &amp; events</text><text x="300" y="158">ADF &amp; jobs</text>
+      <text x="544" y="158">Delta Lake</text><text x="788" y="158">BI &amp; insights</text>
+    </g>
+    <g fill="#b4cddd" font-size="12">
+      <text x="56" y="180">Files · APIs · streams</text><text x="300" y="180">Metadata · schedules</text>
+      <text x="544" y="180">Bronze · Silver · Gold</text><text x="788" y="180">Dashboards · SQL</text>
+    </g>
+    <g fill="#70d9d1"><path d="m249 149 10 6-10 6z"/><path d="m493 149 10 6-10 6z"/><path d="m737 149 10 6-10 6z"/></g>
+  </g>
+</svg>
