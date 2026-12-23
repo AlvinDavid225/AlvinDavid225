@@ -2,24 +2,11 @@
 
 ### Azure Databricks Data Engineer
 
-I'm a **Data Engineer** with **3 years of production ETL experience** at Cognizant and hands-on expertise in **Azure Databricks, PySpark, Delta Lake, Unity Catalog, Structured Streaming and Azure Data Factory**.
+I'm a **Data Engineer** with **3 years of production ETL experience** at Cognizant. I build **batch and real-time pipelines** on Azure using **Medallion Architecture**.
 
-I build **batch and real-time data pipelines** using **Medallion Architecture**, tune Spark workloads, and deliver clean, analytics-ready tables.
+`Azure Databricks` `PySpark` `Delta Lake` `Unity Catalog` `Structured Streaming` `Azure Data Factory` `Advanced SQL` `Python`
 
 📫 [LinkedIn](https://linkedin.com/in/alvindavid225) · [alvindavid225@gmail.com](mailto:alvindavid225@gmail.com)
-
----
-
-## 🛠 Technical Skills
-
-| Area | Skills |
-|---|---|
-| **Big Data** | Azure Databricks, Apache Spark, PySpark, Structured Streaming, Databricks Workflows |
-| **Lakehouse** | Delta Lake, Medallion Architecture, Unity Catalog, MERGE, OPTIMIZE, Z-ORDER |
-| **Azure** | Azure Data Factory, ADLS Gen2, Event Hubs, Azure SQL Database, Key Vault |
-| **Languages** | Python, Advanced SQL |
-| **Data Engineering** | ETL / ELT, Data Modeling, Star Schema, Incremental Loading, Data Quality, Spark Optimization |
-| **Other** | AWS S3, Amazon Redshift, Power BI, Git |
 
 ---
 
@@ -79,6 +66,19 @@ Code: [ADF pipelines](https://github.com/AlvinDavid225/medinexus-azure-data-fact
 `Azure Data Factory` `ADLS Gen2` `Azure SQL`
 
 Guide to **11 pipeline patterns**, including metadata-driven loads, watermarking, event triggers, parameterization and error logging.
+
+---
+
+## 🛠 Technical Skills
+
+| Area | Skills |
+|---|---|
+| **Big Data** | Azure Databricks, Apache Spark, PySpark, Structured Streaming, Databricks Workflows |
+| **Lakehouse** | Delta Lake, Medallion Architecture, Unity Catalog, MERGE, OPTIMIZE, Z-ORDER |
+| **Azure** | Azure Data Factory, ADLS Gen2, Event Hubs, Azure SQL Database, Key Vault |
+| **Languages** | Python, Advanced SQL |
+| **Data Engineering** | ETL / ELT, Data Modeling, Star Schema, Incremental Loading, Data Quality, Spark Optimization |
+| **Other** | AWS S3, Amazon Redshift, Power BI, Git |
 
 ---
 
