@@ -1,40 +1,8 @@
-<p align="center">
-  <img src="assets/banner.svg" width="846" alt="Alvin David, Data Engineer. Raw records become ordered Bronze, Silver and Gold tables.">
-</p>
+<p align="center"><a href="https://linkedin.com/in/alvindavid225"><picture><source media="(max-width: 640px)" srcset="assets/header-phone.svg"><img src="assets/header.svg" width="846" align="top" alt="Alvin David, Data Engineer. 3 years of production ETL at Cognizant."></picture></a><a href="https://github.com/AlvinDavid225/medinexus-azure-data-platform"><picture><source media="(max-width: 640px)" srcset="assets/medinexus.svg"><img src="assets/row-medinexus.svg" width="846" align="top" alt="MediNexus Healthcare Platform, 5 datasets. Problem: Five datasets, three different ways to load them. Fix: One control table tells the pipeline what to do."></picture></a><a href="https://github.com/AlvinDavid225/azure-databricks-real-time-streaming"><picture><source media="(max-width: 640px)" srcset="assets/fleet.svg"><img src="assets/row-fleet.svg" width="846" align="top" alt="Fleet Telemetry Streaming, 163K+ events. Problem: Replayed batches can create duplicate alerts. Fix: Delta MERGE keeps one current row per vehicle."></picture></a><a href="https://github.com/AlvinDavid225/nyc-taxi-azure-databricks-pipeline"><picture><source media="(max-width: 640px)" srcset="assets/taxi.svg"><img src="assets/row-taxi.svg" width="846" align="top" alt="NYC Taxi Pipeline, 38.3M trips. Problem: A type mismatch diverted 92% of rows. Fix: Cast each file, then salted an 88% skew."></picture></a><a href="https://github.com/AlvinDavid225/azure-databricks-ecommerce-lakehouse"><picture><source media="(max-width: 640px)" srcset="assets/ecommerce.svg"><img src="assets/row-ecommerce.svg" width="846" align="top" alt="E-Commerce Lakehouse, 1.5M+ records. Problem: Nine raw CSV files, no single source of truth. Fix: A governed star schema, refreshed on a schedule."></picture></a><a href="https://github.com/AlvinDavid225/professional-certifications"><picture><source media="(max-width: 640px)" srcset="assets/certs-phone.svg"><img src="assets/certs.svg" width="846" align="top" alt="4 certifications: AZ-900, DP-900, AI-900 and AWS Certified Cloud Practitioner (May 2023 to May 2026)"></picture></a></p>
 
-<p align="center">
-  <a href="https://linkedin.com/in/alvindavid225"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="mailto:alvindavid225@gmail.com"><b>Email me</b></a> &nbsp;·&nbsp;
-  <a href="#selected-builds"><b>Projects</b></a> &nbsp;·&nbsp;
-  <a href="#4-certifications"><b>Certifications</b></a>
-</p>
+<p align="center"><a href="https://linkedin.com/in/alvindavid225"><b>LinkedIn</b></a> &nbsp;·&nbsp; <a href="mailto:alvindavid225@gmail.com"><b>alvindavid225@gmail.com</b></a></p>
 
-I build pipelines that turn messy files and live events into tables people can trust. I spent three years doing that in production at Cognizant, and I now build end-to-end lakehouses on Azure and Databricks.
-
-## In production at Cognizant
-
-<table>
-  <tr>
-    <td align="center" width="282"><h3>20+</h3>production Talend ETL jobs developed and supported</td>
-    <td align="center" width="282"><h3>25</h3>vendor feeds handled by one metadata-driven framework</td>
-    <td align="center" width="282"><h3>5</h3>automated quality checks on each feed before loading</td>
-  </tr>
-</table>
-
-**Worked with:** Talend, AWS S3, Amazon Redshift, REST APIs and SQL
-
-## Selected builds
-
-Each card shows the engineering problem behind the project. Click one to open its repository.
-
-<p align="center">
-  <a href="https://github.com/AlvinDavid225/medinexus-azure-data-platform"><img src="assets/medinexus.svg" width="412" alt="MediNexus Healthcare Platform: 5 datasets from 2 source systems, one metadata-driven framework with full, append and merge loads"></a>
-  <a href="https://github.com/AlvinDavid225/azure-databricks-real-time-streaming"><img src="assets/fleet.svg" width="412" alt="Fleet Telemetry Streaming: 163K+ simulated events, one current alert row per vehicle"></a>
-  <a href="https://github.com/AlvinDavid225/nyc-taxi-azure-databricks-pipeline"><img src="assets/taxi.svg" width="412" alt="NYC Taxi Pipeline: 38.3M trips, schema mismatch fixed and 88% Manhattan skew salted"></a>
-  <a href="https://github.com/AlvinDavid225/azure-databricks-ecommerce-lakehouse"><img src="assets/ecommerce.svg" width="412" alt="E-Commerce Lakehouse: 1.5M+ records modeled into a governed star schema"></a>
-</p>
-
-### Look inside
+## How I solved them
 
 <details>
 <summary><b>MediNexus:</b> how can one pipeline load every table differently?</summary>
@@ -95,18 +63,5 @@ Orders and payments load with Delta `MERGE`. Payments match on order ID and paym
 </details>
 
 **More:** [ADF Real-World Scenarios](https://github.com/AlvinDavid225/ADF-Real-World-Scenarios), a guide to 11 pipeline patterns.
-
-## 4 certifications
-
-<p align="center">
-  <a href="https://github.com/AlvinDavid225/professional-certifications"><img src="assets/az900.svg" width="202" alt="Microsoft Certified: Azure Fundamentals, AZ-900, October 2022"></a>
-  <a href="https://github.com/AlvinDavid225/professional-certifications"><img src="assets/dp900.svg" width="202" alt="Microsoft Certified: Azure Data Fundamentals, DP-900, October 2022"></a>
-  <a href="https://github.com/AlvinDavid225/professional-certifications"><img src="assets/ai900.svg" width="202" alt="Microsoft Certified: Azure AI Fundamentals, AI-900, December 2022"></a>
-  <a href="https://github.com/AlvinDavid225/professional-certifications"><img src="assets/aws.svg" width="202" alt="AWS Certified Cloud Practitioner, May 2023 to May 2026"></a>
-</p>
-
-## Hiring for a data engineering role?
-
-[Email me](mailto:alvindavid225@gmail.com) or [connect on LinkedIn](https://linkedin.com/in/alvindavid225).
 
 <sub>The four builds are independent portfolio projects using public, simulated or demonstration data. MediNexus was implemented in my own Azure subscription and is based on a published reference architecture.</sub>
