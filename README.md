@@ -1,75 +1,83 @@
 # Hi, I'm Alvin David 👋
 
-### Azure Databricks Data Engineer
+## Data Engineer
 
-I'm a **Data Engineer** with **3 years of production ETL experience** at Cognizant. I build **batch and real-time pipelines** on Azure using **Medallion Architecture**.
+I'm a **Data Engineer** with **3 years of production data engineering experience** at Cognizant and hands-on expertise in **Azure Databricks, PySpark, Delta Lake, Unity Catalog, Structured Streaming and Azure Data Factory**.
 
-`Azure Databricks` `PySpark` `Delta Lake` `Unity Catalog` `Structured Streaming` `Azure Data Factory` `Advanced SQL` `Python`
+I work across **batch and real-time pipelines, ETL / ELT, data modeling, data warehousing, lakehouse design, data quality and SQL optimization**.
 
 📫 [LinkedIn](https://linkedin.com/in/alvindavid225) · [alvindavid225@gmail.com](mailto:alvindavid225@gmail.com)
 
 ---
 
-## 🚀 Featured Projects
+# 🚀 Featured Projects
 
-### ⚡ [Fleet Telemetry Real-Time Streaming Platform](https://github.com/AlvinDavid225/azure-databricks-real-time-streaming)
+## 🏥 [MediNexus: Metadata-Driven Healthcare Data Platform](https://github.com/AlvinDavid225/medinexus-azure-data-platform)
 
-`Azure Databricks` `PySpark` `Structured Streaming` `Event Hubs (Kafka)` `Delta Lake` `Unity Catalog`
+`Azure Data Factory` `Azure Databricks` `PySpark` `Delta Lake` `Unity Catalog` `Azure SQL` `PostgreSQL`
 
-Real-time fleet monitoring platform that processed **163,000+ simulated telemetry events** through three concurrent streams.
+**❗ Problem:** Hospital data sits in PostgreSQL tables and partner CSV files, and each dataset needs a different load.
 
-- **Medallion streaming:** Bronze → Silver → Gold, with checkpointing and watermarking
-- **Real-time aggregation:** one-minute tumbling windows and stream-static joins
-- **No duplicate alerts:** `foreachBatch` + Delta `MERGE` keeps one current alert per vehicle
+**✅ Solution:** One metadata-driven pipeline that reads control tables and loads every dataset the right way.
+
+- **Metadata-driven ADF:** Azure SQL control tables decide what to load and how
+- **Full, append and MERGE loads:** watermarks handle incremental data
+- **Medallion Architecture:** reusable PySpark notebooks from Bronze to Gold
+- **Governance and security:** Unity Catalog, Key Vault and managed identity
+- **Monitoring:** audit log for every table and an email summary after each run
+- **CI/CD setup:** ADF and Databricks connected to GitHub, with ADF deployment templates published to `adf_publish`
+
+**Code:** [ADF pipelines](https://github.com/AlvinDavid225/medinexus-azure-data-factory) · [Databricks notebooks](https://github.com/AlvinDavid225/medinexus-adb-repo)
+
+## ⚡ [Fleet Telemetry Real-Time Streaming Platform](https://github.com/AlvinDavid225/azure-databricks-real-time-streaming)
+
+`Azure Databricks` `PySpark` `Structured Streaming` `Event Hubs` `Delta Lake` `Unity Catalog`
+
+**❗ Problem:** Fleet teams need to see speeding, low fuel and engine faults while vehicles are still on the road.
+
+**✅ Solution:** A streaming pipeline that processed **163,000+ simulated events** and shows the latest alert for each vehicle.
+
+- **Medallion Architecture:** Bronze, Silver and Gold streams running together
+- **Real-time aggregation:** one-minute windows, watermarking and stream-static joins
+- **No duplicate alerts:** `foreachBatch` with Delta **MERGE**
 - **Reporting:** live operations dashboard in Databricks AI/BI
 
-### 🏗️ [Azure Databricks E-Commerce Lakehouse](https://github.com/AlvinDavid225/azure-databricks-ecommerce-lakehouse)
+## 🏗️ [Azure Databricks E-Commerce Lakehouse](https://github.com/AlvinDavid225/azure-databricks-ecommerce-lakehouse)
 
 `Azure Databricks` `PySpark` `Delta Lake` `Unity Catalog` `Databricks Workflows` `AI/BI`
 
-End-to-end lakehouse that turns 9 raw CSV files, **1.5M+ records**, into a governed star schema.
+**❗ Problem:** Sales data is spread across 9 raw CSV files with nulls, invalid values and no single source of truth.
+
+**✅ Solution:** A governed lakehouse that turns **1.5M+ records** into one trusted star schema.
 
 - **Medallion Architecture:** raw, cleaned and business-ready Delta tables
-- **Safe reruns:** idempotent Delta `MERGE` loads for orders and payments
 - **Data modeling:** star schema with one fact table and four dimensions
-- **Performance:** `OPTIMIZE` + `Z-ORDER` on the fact table
-- **Governance and scheduling:** Unity Catalog lineage and a daily Databricks Workflow
+- **Safe reruns:** idempotent Delta **MERGE** loads
+- **Performance:** **OPTIMIZE** and **Z-ORDER** on the fact table
+- **Automation:** daily Databricks Workflow with Unity Catalog lineage
 
-### 🚕 [NYC Yellow Taxi Data Pipeline](https://github.com/AlvinDavid225/nyc-taxi-azure-databricks-pipeline)
+## 🚕 [NYC Yellow Taxi Data Pipeline](https://github.com/AlvinDavid225/nyc-taxi-azure-databricks-pipeline)
 
 `Azure Databricks` `PySpark` `Delta Lake` `ADLS Gen2` `Azure Key Vault` `Power BI`
 
-Large-scale batch pipeline processing **38.3 million taxi trips**.
+**❗ Problem:** A data type mismatch pushed 92% of rows into rescued data, and Manhattan alone held 88% of trips.
 
-- **Schema mismatch solved:** recovered 92% of rows that had landed in rescued data
-- **Data skew solved:** four-bucket salting for Manhattan, which held 88% of trips
-- **Less shuffling:** broadcast join with a 265-row lookup table
+**✅ Solution:** A batch pipeline that recovered those rows and balanced the skew across **38.3 million trips**.
+
+- **Medallion Architecture:** Bronze to Gold, with KPI tables for Power BI
+- **Schema fix:** each file read separately with explicit data types
+- **Spark optimization:** four-bucket **salting**, **broadcast join** and **Z-ORDER**
 - **Data quality:** eight rules removed 2.7M invalid rows
-- **Secure access:** Azure Key Vault + OAuth 2.0
 
-### 🏥 [MediNexus Healthcare Data Platform](https://github.com/AlvinDavid225/medinexus-azure-data-platform)
-
-`Azure Data Factory` `Azure Databricks` `PySpark` `Delta Lake` `Unity Catalog` `Azure SQL` `Logic Apps`
-
-Metadata-driven platform that loads PostgreSQL tables and partner CSV files into a healthcare lakehouse.
-
-- **One reusable framework:** Azure SQL control tables tell ADF what to load and how
-- **Three load types:** full, append and `MERGE`, with watermark-based incremental loading
-- **Medallion Architecture:** parameterized PySpark notebooks from Bronze to Gold
-- **Monitoring:** audit log for every table, plus an email summary after each run
-- **Analytics:** Databricks dashboards and Genie on the Gold tables
-
-Code: [ADF pipelines](https://github.com/AlvinDavid225/medinexus-azure-data-factory) · [Databricks notebooks](https://github.com/AlvinDavid225/medinexus-adb-repo)
-
-### 🔄 [Azure Data Factory Real-World Scenarios](https://github.com/AlvinDavid225/ADF-Real-World-Scenarios)
+## 🔄 [Azure Data Factory Real-World Scenarios](https://github.com/AlvinDavid225/ADF-Real-World-Scenarios)
 
 `Azure Data Factory` `ADLS Gen2` `Azure SQL`
 
-Guide to **11 pipeline patterns**, including metadata-driven loads, watermarking, event triggers, parameterization and error logging.
+Guide to **11 pipeline patterns**, including dynamic loads, watermarking, event triggers and error logging.
 
 ---
 
-## 🛠 Technical Skills
+# 🛠 Technical Skills
 
 | Area | Skills |
 |---|---|
@@ -77,21 +85,23 @@ Guide to **11 pipeline patterns**, including metadata-driven loads, watermarking
 | **Lakehouse** | Delta Lake, Medallion Architecture, Unity Catalog, MERGE, OPTIMIZE, Z-ORDER |
 | **Azure** | Azure Data Factory, ADLS Gen2, Event Hubs, Azure SQL Database, Key Vault |
 | **Languages** | Python, Advanced SQL |
-| **Data Engineering** | ETL / ELT, Data Modeling, Star Schema, Incremental Loading, Data Quality, Spark Optimization |
-| **Other** | AWS S3, Amazon Redshift, Power BI, Git |
+| **Data Engineering** | ETL / ELT, Incremental Loading, Data Quality, Spark Optimization |
+| **Data Warehousing** | Amazon Redshift, Data Modeling, Star Schema, Fact and Dimension Tables |
+| **Other** | AWS S3, REST APIs, Power BI, Git, GitHub |
 
 ---
 
-## 💼 Production Experience
+# 💼 Production Experience
 
 **Cognizant · 3 years**
 
-- Developed and supported **20+ production ETL pipelines** using SQL, AWS S3, REST APIs and Amazon Redshift
-- Built a metadata-driven ingestion framework for **25 vendor and brand feeds**, with automated quality checks, retries and alerts
+- Developed and supported **20+ production data pipelines** using SQL, AWS S3, REST APIs and Amazon Redshift
+- Built a **metadata-driven ingestion framework** for **25 vendor and brand feeds**, with automated quality checks, retries and alerts
+- Designed **Redshift fact and dimension tables** for reporting
 
 ---
 
-## 📜 Certifications
+# 📜 Certifications
 
 - **AZ-900:** Microsoft Certified: Azure Fundamentals
 - **DP-900:** Microsoft Certified: Azure Data Fundamentals
